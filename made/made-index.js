@@ -36,9 +36,9 @@ live.push({el:a,pad:pad,ico:ico,sh:$('.shadow',a),sheen:$('.sheen',ico),ph:n*1.7
 });
 (function(){var e=document.createElement('div');e.className='item empty';e.setAttribute('data-cat','apps');e.innerHTML='<div class="pad"><span class="n micro">0'+(ITEMS.length+1)+'</span></div><p class="soon">Next one. Soon.</p>';shelf.appendChild(e)})();
 var SHOWROOM={href:'https://showroom.intention.ltd',img:'https://showroom.intention.ltd/assets/boot/cover_h_1920.webp',imgV:'https://showroom.intention.ltd/assets/boot/cover_v_1080.webp',
-title:'UNSEEN Showroom'};   // 2026-10-16（韋傑）：副標、說明、標籤都拿掉，只留標題＋右邊 Enter
+title:'INTENTION Showroom'};   // 2026-10-16（韋傑）：副標、說明、標籤都拿掉，只留標題＋右邊 Enter
 (function(){var s=SHOWROOM,a=document.createElement('a');a.className='item wide';a.href=s.href;a.setAttribute('data-cat','goods');
-a.innerHTML='<div class="pad"><div class="shot"><picture><source media="(max-width:699px)" srcset="'+s.imgV+'"><img src="'+s.img+'" alt="UNSEEN Showroom 的中庭" loading="lazy"></picture></div><span class="n micro">01</span><span class="os micro">Web 3D</span></div>'+
+a.innerHTML='<div class="pad"><div class="shot"><picture><source media="(max-width:699px)" srcset="'+s.imgV+'"><img src="'+s.img+'" alt="INTENTION Showroom 的中庭" loading="lazy"></picture></div><span class="n micro">01</span><span class="os micro">Web 3D</span></div>'+
 '<div class="meta one"><p class="title">'+s.title+'</p><span class="key">Enter</span></div>';
 shelf.appendChild(a)})();
 function depth(){live.forEach(function(o){var s=o.ico.offsetWidth,T=s*.13,G=s*.045;
